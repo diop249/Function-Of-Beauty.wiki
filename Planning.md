@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcolorlib.com%2Fwp%2Fblank-website-templates%2F&psig=AOvVaw0EKDTkP8tsrblZXenK8t8-&ust=1620932988519000&source=images&cd=vfe&ved=0CAoQjRxqFwoTCJCRo4zsxPACFQAAAAAdAAAAABAI)Welcome to the Function-Of-Beauty wiki!
