@@ -1,1 +1,1 @@
-**Shared the Wiki Page in a Google Docs.**
+[WIKI PAGE](https://github.com/diop249/Function-Of-Beauty/blob/master/WIKI/Wiki%20Page.pdf)
