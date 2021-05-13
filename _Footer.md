@@ -1,1 +1,1 @@
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcolorlib.com%2Fwp%2Fblank-website-templates%2F&psig=AOvVaw0CKwxHYpVwkhzyqya_2SCY&ust=1620963217395000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCOjfqdjcxfACFQAAAAAdAAAAABAD)
+![](https://colorlib.com/wp/wp-content/uploads/sites/2/blank-website-templates.jpg)
